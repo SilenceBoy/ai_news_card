@@ -1102,6 +1102,23 @@
       "techCount": 4,
       "published": true,
       "blackboardImage": null
+    },
+    {
+      "date": "2026-11-09",
+      "endDate": "2026-11-15",
+      "filename": "weeklies/20261109-20261115周新闻.html",
+      "title": "AI圈热点周报 第67期",
+      "summary": "MiniMax 开源 H3-Image，瞄准 4K 图像生成与编辑；百度发布 ERNIE 5.5 Flash Preview，强调长上下文与智能体能力；百度世界推出“词元所”，将模型调用引入交易与质量选择",
+      "highlights": [
+        "MiniMax 开源 H3-Image，瞄准 4K 图像生成与编辑",
+        "百度发布 ERNIE 5.5 Flash Preview，强调长上下文与智能体能力",
+        "百度世界推出“词元所”，将模型调用引入交易与质量选择"
+      ],
+      "newsCount": 10,
+      "toolCount": 3,
+      "techCount": 7,
+      "published": true,
+      "blackboardImage": null
     }
   ],
   "settings": {

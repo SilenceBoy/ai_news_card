@@ -1119,6 +1119,23 @@
       "techCount": 7,
       "published": true,
       "blackboardImage": null
+    },
+    {
+      "date": "2026-11-16",
+      "endDate": "2026-11-22",
+      "filename": "weeklies/20261116-20261122周新闻.html",
+      "title": "AI圈热点周报 第68期",
+      "summary": "阿里发布 Qwen4-Max，主打百万上下文与低成本复杂任务；DeepSeek 调整搜索与抓取计费，补全文件、OCR 与语音 API；openEuler 发布面向 Agentic Infra 的操作系统与相关能力",
+      "highlights": [
+        "阿里发布 Qwen4-Max，主打百万上下文与低成本复杂任务",
+        "DeepSeek 调整搜索与抓取计费，补全文件、OCR 与语音 API",
+        "openEuler 发布面向 Agentic Infra 的操作系统与相关能力"
+      ],
+      "newsCount": 12,
+      "toolCount": 7,
+      "techCount": 6,
+      "published": true,
+      "blackboardImage": null
     }
   ],
   "settings": {

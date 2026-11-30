@@ -1136,6 +1136,23 @@
       "techCount": 6,
       "published": true,
       "blackboardImage": null
+    },
+    {
+      "date": "2026-11-23",
+      "endDate": "2026-11-29",
+      "filename": "weeklies/20261123-20261129周新闻.html",
+      "title": "AI圈热点周报 第69期",
+      "summary": "智谱发布 GLM-5.4，循环计算与视觉能力拓展编程边界；腾讯开源 Hy-MT3 翻译模型，让多语种本地化有了专用底座；Hy4 flash 量化权重与桌面部署路径更新，本地推理更可操作",
+      "highlights": [
+        "智谱发布 GLM-5.4，循环计算与视觉能力拓展编程边界",
+        "腾讯开源 Hy-MT3 翻译模型，让多语种本地化有了专用底座",
+        "Hy4 flash 量化权重与桌面部署路径更新，本地推理更可操作"
+      ],
+      "newsCount": 10,
+      "toolCount": 3,
+      "techCount": 9,
+      "published": true,
+      "blackboardImage": null
     }
   ],
   "settings": {

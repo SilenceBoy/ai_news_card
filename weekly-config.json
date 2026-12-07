@@ -1153,6 +1153,23 @@
       "techCount": 9,
       "published": true,
       "blackboardImage": null
+    },
+    {
+      "date": "2026-11-30",
+      "endDate": "2026-12-06",
+      "filename": "weeklies/20261130-20261206周新闻.html",
+      "title": "AI圈热点周报 第70期",
+      "summary": "MiniMax 发布 M4：原生多模态与长程任务升级，权重仍待开放；Qwen4-35B-A3B 开放：百万上下文进入可自部署模型；阿里开放“百慕大”科研系统，强调科学家主导与过程可追溯",
+      "highlights": [
+        "MiniMax 发布 M4：原生多模态与长程任务升级，权重仍待开放",
+        "Qwen4-35B-A3B 开放：百万上下文进入可自部署模型",
+        "阿里开放“百慕大”科研系统，强调科学家主导与过程可追溯"
+      ],
+      "newsCount": 12,
+      "toolCount": 1,
+      "techCount": 10,
+      "published": true,
+      "blackboardImage": null
     }
   ],
   "settings": {

@@ -1170,6 +1170,23 @@
       "techCount": 10,
       "published": true,
       "blackboardImage": null
+    },
+    {
+      "date": "2026-12-07",
+      "endDate": "2026-12-13",
+      "filename": "weeklies/20261207-20261213周新闻.html",
+      "title": "AI圈热点周报 第71期",
+      "summary": "蚂蚁 inclusionAI 开放 Ling-3.2-flash 权重，主打复杂工作与部署效率；腾讯发布 WeMM-Embedding-Omni，把文字、图像、音频与视频映射到统一向量空间；上海人工智能实验室公开 Sage-Evolve-35B 完整权重，让后训练改进过程可追溯",
+      "highlights": [
+        "蚂蚁 inclusionAI 开放 Ling-3.2-flash 权重，主打复杂工作与部署效率",
+        "腾讯发布 WeMM-Embedding-Omni，把文字、图像、音频与视频映射到统一向量空间",
+        "上海人工智能实验室公开 Sage-Evolve-35B 完整权重，让后训练改进过程可追溯"
+      ],
+      "newsCount": 13,
+      "toolCount": 4,
+      "techCount": 10,
+      "published": true,
+      "blackboardImage": null
     }
   ],
   "settings": {
